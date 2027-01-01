@@ -21,9 +21,9 @@ The App is intended for a general audience. If you are a minor, please use it wi
 
 Chapters, films and rewards inside the App have no real-world monetary value. They cannot be exchanged for money, sold or transferred.
 
-## 4. Advertisements and Purchases
+## 4. Advertisements and Rewarded Access
 
-The App shows no advertisements and has no in-app purchases.
+The App may show rewarded video ads through **Google AdMob**. Watching them is voluntary. A reward is granted only when the advertising service confirms that the conditions have been met. Ads may be unavailable because of network conditions, region, device compatibility or advertising-service availability. The App has no in-app purchases.
 
 ## 5. Saved Data
 
@@ -35,7 +35,7 @@ You may use the App for personal, non-commercial entertainment, subject to appli
 
 - Copy, redistribute, sell or commercially exploit the App's content without authorization;
 - Reverse engineer, modify or interfere with the App except where permitted by law;
-- Circumvent technical restrictions or compromise the App's security;
+- Circumvent technical restrictions, falsify ad rewards or compromise the App's security;
 - Use the App unlawfully or infringe the rights of others.
 
 ## 7. Intellectual Property
@@ -44,7 +44,7 @@ The App's original content, design, text and other protected materials are owned
 
 ## 8. Third-Party Services
 
-The App is distributed through Google Play, which is governed by its own terms and privacy policy. We do not control its availability or operation. For information about data handling, see the App's **Privacy Policy**.
+Third-party services such as Google AdMob are governed by their own terms and privacy policies. We do not control their availability or independent operations. For information about data handling, see the App's **Privacy Policy**.
 
 ## 9. Availability, Updates and Changes
 
